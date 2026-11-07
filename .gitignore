@@ -188,3 +188,10 @@ data/*.sq*
 data/*/*.sq*
 data/*.SQ*
 data/*/*.SQ*
+
+# Allow the small cleaned/processed CSVs so the team can share them through git
+!data/02-processed/*.csv
+
+# Keep all raw data out of git (shapefiles/geodatabases are too big for GitHub)
+data/00-raw/*
+!data/00-raw/.gitkeep
