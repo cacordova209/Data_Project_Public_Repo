@@ -195,3 +195,9 @@ data/*/*.SQ*
 # Keep all raw data out of git (shapefiles/geodatabases are too big for GitHub)
 data/00-raw/*
 !data/00-raw/.gitkeep
+
+voiceover/
+results/video/
+results/map_animation/
+results/slide_figures/
+modules/make_map_animation.py
