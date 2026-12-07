@@ -12,6 +12,8 @@ def get_raw(file_list, destination_directory):
                           (the desired local filename).
         destination_directory (str): The path to the directory where files
                                      should be saved.
+    Returns:
+        None
     """
     if not os.path.exists(destination_directory):
         print(f"Error directory {destination_directory} does not exist")
