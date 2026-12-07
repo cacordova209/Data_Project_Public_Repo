@@ -1,7 +1,7 @@
-"""EDA helpers for the wildfire non-renewal project (Checkpoint 3).
+"""EDA helpers for the wildfire non-renewal project.
 
 load_panel() builds the merged ZIP-year table from data/02-processed.
-The plot_* functions draw graphs 5-8 of the EDA plan.
+The plot_* functions draw graphs 5-9 of the EDA plan.
 
 Contents:
     load_panel, zip_level, add_groups: data preparation.
